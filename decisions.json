@@ -1,0 +1,3766 @@
+[
+  {
+    "source": "01_apex_bolts_email.txt",
+    "sha256": "c22364e25e3d1287a8a33f1d065dae963f3760942e49ddec90acc9351ce8e6cc",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "AUTO_APPROVE",
+    "reason_codes": [
+      "ALL_CHECKS_PASSED"
+    ],
+    "vendor_id": "VND-101",
+    "extracted": {
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "gstin": "29AABCA1234F1Z5",
+      "sender_domain": "apexindustrial.in",
+      "invoice_number": "APX-2026-901",
+      "po_number": "PO-2026-001",
+      "currency": "INR",
+      "subtotal": "20000.00",
+      "gst": "3600.00",
+      "total": "23600.00",
+      "bank_account": "****9384",
+      "ifsc": "HDFC0000123",
+      "items": [
+        {
+          "sku": "BOLT-M8",
+          "description": "Stainless M8 Bolts (Box of 100)",
+          "qty": 20,
+          "unit_price": "800.00",
+          "amount": "16000.00"
+        },
+        {
+          "sku": "WSHR-M8",
+          "description": "Spring Washers (Box of 100)",
+          "qty": 10,
+          "unit_price": "400.00",
+          "amount": "4000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        8
+      ],
+      "po_number": [
+        2,
+        10
+      ],
+      "vendor_name": [
+        7
+      ],
+      "gstin": [
+        7
+      ],
+      "currency": [
+        11,
+        14,
+        15,
+        17,
+        18,
+        19
+      ],
+      "items": [
+        14,
+        15
+      ],
+      "subtotal": [
+        17
+      ],
+      "gst": [
+        18
+      ],
+      "total": [
+        19
+      ],
+      "bank_account": [
+        21
+      ],
+      "ifsc": [
+        21
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-101",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "gstin",
+        "result": "PASS",
+        "evidence": {
+          "expected": "29AABCA1234F1Z5",
+          "actual": "29AABCA1234F1Z5"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "apexindustrial.in",
+          "actual": "apexindustrial.in"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****9384",
+          "expected": "****9384"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "HDFC0000123",
+          "expected": "HDFC0000123"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-001"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-101",
+          "actual": "VND-101"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "23600.00",
+          "tolerance": "50",
+          "actual": "23600.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "BOLT-M8",
+          "price": "800.00",
+          "limit": "800.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 2,
+          "sku": "WSHR-M8",
+          "price": "400.00",
+          "limit": "400.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "BOLT-M8",
+          "qty": 20,
+          "limit": 20
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "WSHR-M8",
+          "qty": 10,
+          "limit": 10
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "23600.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "23600.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 20,
+          "price": "800.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "16000.00",
+          "actual": "16000.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 2,
+          "qty": 10,
+          "price": "400.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 2,
+          "expected": "4000.00",
+          "actual": "4000.00"
+        }
+      },
+      {
+        "rule": "subtotal",
+        "result": "PASS",
+        "evidence": {
+          "expected": "20000.00",
+          "actual": "20000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "3600.00",
+          "actual": "3600.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "23600.00",
+          "stated": "23600.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "01_apex_bolts_email.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      },
+      {
+        "rule": "remaining_quantity",
+        "result": "PASS",
+        "evidence": {
+          "requested": {
+            "BOLT-M8": 20,
+            "WSHR-M8": 10
+          },
+          "available": {
+            "BOLT-M8": 20,
+            "WSHR-M8": 10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "source": "02_cloudscale_gpu_ocr.json",
+    "sha256": "b12d92a97744cda7bcb82876921146535fd9756de6f168d72dee1ab529dd6929",
+    "document_type": "invoice",
+    "format": "ocr",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "ESCALATE_TO_HUMAN",
+    "reason_codes": [
+      "ABOVE_APPROVAL_CAP"
+    ],
+    "vendor_id": "VND-102",
+    "extracted": {
+      "vendor_name": "CloudScale Infra Solutions",
+      "gstin": "27AADCC5678K1Z2",
+      "sender_domain": null,
+      "invoice_number": "CS-2026-4410",
+      "po_number": "PO-2026-002",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "11700.00",
+      "total": "76700.00",
+      "bank_account": "****5501",
+      "ifsc": "ICIC0000456",
+      "items": [
+        {
+          "sku": "GPU-NODE-M",
+          "description": "Dedicated Inference Node (Monthly)",
+          "qty": 1,
+          "unit_price": "65000.00",
+          "amount": "65000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "vendor_name": [
+        2
+      ],
+      "gstin": [
+        2
+      ],
+      "invoice_number": [
+        3
+      ],
+      "po_number": [
+        3
+      ],
+      "currency": [
+        4,
+        5,
+        6
+      ],
+      "items": [
+        4
+      ],
+      "gst": [
+        5
+      ],
+      "total": [
+        6
+      ],
+      "bank_account": [
+        7
+      ],
+      "ifsc": [
+        7
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-102",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "gstin",
+        "result": "PASS",
+        "evidence": {
+          "expected": "27AADCC5678K1Z2",
+          "actual": "27AADCC5678K1Z2"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****5501",
+          "expected": "****5501"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "ICIC0000456",
+          "expected": "ICIC0000456"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-002"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-102",
+          "actual": "VND-102"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "76700.00",
+          "tolerance": "50",
+          "actual": "76700.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "GPU-NODE-M",
+          "price": "65000.00",
+          "limit": "65000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "GPU-NODE-M",
+          "qty": 1,
+          "limit": 1
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "FAIL",
+        "evidence": {
+          "total": "76700.00",
+          "limit": "50000"
+        },
+        "reason": "ABOVE_APPROVAL_CAP"
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "76700.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "65000.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "65000.00",
+          "actual": "65000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "11700.00",
+          "actual": "11700.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "76700.00",
+          "stated": "76700.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "02_cloudscale_gpu_ocr.json"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "03_bharat_cartons.csv",
+    "sha256": "a8564c598a7f67ee60c7dc16f7ae4063202962143d762f582009dfd569ab100b",
+    "document_type": "invoice",
+    "format": "csv",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "AUTO_APPROVE",
+    "reason_codes": [
+      "ALL_CHECKS_PASSED"
+    ],
+    "vendor_id": "VND-103",
+    "extracted": {
+      "vendor_name": "Bharat Packaging & Cartons",
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": "BP-2026-0519",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "4050.00",
+      "total": "26560.00",
+      "bank_account": "****3344",
+      "ifsc": "SBIN0004321",
+      "items": [
+        {
+          "sku": "BOX-5PLY",
+          "description": "5-Ply Corrugated Cartons",
+          "qty": 500,
+          "unit_price": "45.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "vendor_name": [
+        2
+      ],
+      "invoice_number": [
+        2
+      ],
+      "po_number": [
+        2
+      ],
+      "currency": [
+        2
+      ],
+      "gst": [
+        2
+      ],
+      "total": [
+        2
+      ],
+      "bank_account": [
+        2
+      ],
+      "ifsc": [
+        2
+      ],
+      "items": [
+        2
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-103",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****3344",
+          "expected": "****3344"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "SBIN0004321",
+          "expected": "SBIN0004321"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-003"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-103",
+          "actual": "VND-103"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "26550.00",
+          "tolerance": "50",
+          "actual": "26560.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "BOX-5PLY",
+          "price": "45.00",
+          "limit": "45.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "BOX-5PLY",
+          "qty": 500,
+          "limit": 500
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "26560.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "26560.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 500,
+          "price": "45.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "4050.00",
+          "actual": "4050.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "26550.00",
+          "stated": "26560.00",
+          "delta": "10.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "03_bharat_cartons.csv"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      },
+      {
+        "rule": "remaining_quantity",
+        "result": "PASS",
+        "evidence": {
+          "requested": {
+            "BOX-5PLY": 500
+          },
+          "available": {
+            "BOX-5PLY": 500
+          }
+        }
+      }
+    ]
+  },
+  {
+    "source": "04_bharat_cartons_fwd_email.txt",
+    "sha256": "f11937f37c4e67164450c486908305c63a19527598e42a4e973a7111904450e2",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "DUPLICATE_IN_BATCH"
+    ],
+    "vendor_id": "VND-103",
+    "extracted": {
+      "vendor_name": "Bharat Packaging & Cartons",
+      "gstin": null,
+      "sender_domain": "bharatpack.com",
+      "invoice_number": "BP-2026-0519",
+      "po_number": "PO-2026-003",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "4050.00",
+      "total": "26560.00",
+      "bank_account": "****3344",
+      "ifsc": "SBIN0004321",
+      "items": [
+        {
+          "sku": null,
+          "description": "5-Ply Corrugated Cartons",
+          "qty": 500,
+          "unit_price": "45.00",
+          "amount": "22500.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        6
+      ],
+      "po_number": [
+        2,
+        7
+      ],
+      "vendor_name": [
+        5
+      ],
+      "currency": [
+        8,
+        9,
+        10
+      ],
+      "items": [
+        8
+      ],
+      "gst": [
+        9
+      ],
+      "total": [
+        10
+      ],
+      "bank_account": [
+        11
+      ],
+      "ifsc": [
+        11
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-103",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "bharatpack.com",
+          "actual": "bharatpack.com"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****3344",
+          "expected": "****3344"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "SBIN0004321",
+          "expected": "SBIN0004321"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-003"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-103",
+          "actual": "VND-103"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "26550.00",
+          "tolerance": "50",
+          "actual": "26560.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "BOX-5PLY",
+          "price": "45.00",
+          "limit": "45.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "BOX-5PLY",
+          "qty": 500,
+          "limit": 500
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "26560.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "26560.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 500,
+          "price": "45.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "22500.00",
+          "actual": "22500.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "4050.00",
+          "actual": "4050.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "26550.00",
+          "stated": "26560.00",
+          "delta": "10.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "FAIL",
+        "evidence": {
+          "canonical": "03_bharat_cartons.csv"
+        },
+        "reason": "DUPLICATE_IN_BATCH"
+      }
+    ]
+  },
+  {
+    "source": "05_bharat_already_paid.txt",
+    "sha256": "e885dfa547cc83d8f95c9d6cdc4716119275cb5e294f144b9069c671dca9eea2",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "ALREADY_PAID",
+      "MISSING_FIELDS",
+      "AMBIGUOUS_LINE"
+    ],
+    "vendor_id": "VND-103",
+    "extracted": {
+      "vendor_name": null,
+      "gstin": null,
+      "sender_domain": "bharatpack.com",
+      "invoice_number": "BP-2026-0412",
+      "po_number": "PO-2026-006",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "3240.00",
+      "total": "21240.00",
+      "bank_account": "****3344",
+      "ifsc": "SBIN0004321",
+      "items": [
+        {
+          "sku": null,
+          "description": "Industrial Packing Tape",
+          "qty": 30,
+          "unit_price": "600.00",
+          "amount": "18000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2
+      ],
+      "po_number": [
+        5
+      ],
+      "currency": [
+        6
+      ],
+      "gst": [
+        6
+      ],
+      "total": [
+        6
+      ],
+      "items": [
+        6
+      ],
+      "bank_account": [
+        7
+      ],
+      "ifsc": [
+        7
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "FAIL",
+        "evidence": {
+          "missing": [
+            "vendor"
+          ]
+        },
+        "reason": "MISSING_FIELDS"
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-103",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "bharatpack.com",
+          "actual": "bharatpack.com"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****3344",
+          "expected": "****3344"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "SBIN0004321",
+          "expected": "SBIN0004321"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "FAIL",
+        "evidence": {
+          "payout_id": "PAY-2026-8801"
+        },
+        "reason": "ALREADY_PAID"
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-006"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-103",
+          "actual": "VND-103"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "21240.00",
+          "tolerance": "50",
+          "actual": "21240.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "FAIL",
+        "evidence": {
+          "line": 1,
+          "sku": null,
+          "matches": 0
+        },
+        "reason": "AMBIGUOUS_LINE"
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "21240.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "21240.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 30,
+          "price": "600.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "18000.00",
+          "actual": "18000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "3240.00",
+          "actual": "3240.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "21240.00",
+          "stated": "21240.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "05_bharat_already_paid.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "06_swiftfreight_bank_change.txt",
+    "sha256": "6f6daa92688b029f29e356895751b4e296df7243d1160fadc62f04d04e67258d",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "ESCALATE_TO_HUMAN",
+    "reason_codes": [
+      "UNCLEAR_BANK_DETAILS",
+      "BANK_ACCOUNT_MISMATCH",
+      "IFSC_MISMATCH"
+    ],
+    "vendor_id": "VND-104",
+    "extracted": {
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "gstin": null,
+      "sender_domain": "swiftfreight.in",
+      "invoice_number": "SF-2026-778",
+      "po_number": "PO-2026-004",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "4320.00",
+      "total": "28320.00",
+      "bank_account": "****7777",
+      "ifsc": "YESB0000111",
+      "items": [
+        {
+          "sku": null,
+          "description": "BLR to MUM Express Pallet Freight",
+          "qty": 2,
+          "unit_price": "12000.00",
+          "amount": "24000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        7
+      ],
+      "po_number": [
+        5,
+        8
+      ],
+      "vendor_name": [
+        6
+      ],
+      "currency": [
+        9,
+        10,
+        11
+      ],
+      "items": [
+        9
+      ],
+      "gst": [
+        10
+      ],
+      "total": [
+        11
+      ],
+      "bank_instruction": [
+        13
+      ],
+      "bank_account": [
+        14
+      ],
+      "ifsc": [
+        14
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "extraction",
+        "result": "FAIL",
+        "evidence": {
+          "source": "06_swiftfreight_bank_change.txt"
+        },
+        "reason": "UNCLEAR_BANK_DETAILS"
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-104",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "swiftfreight.in",
+          "actual": "swiftfreight.in"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "****7777",
+          "expected": "****1122"
+        },
+        "reason": "BANK_ACCOUNT_MISMATCH"
+      },
+      {
+        "rule": "ifsc",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "YESB0000111",
+          "expected": "UTIB0000789"
+        },
+        "reason": "IFSC_MISMATCH"
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-004"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-104",
+          "actual": "VND-104"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "28320.00",
+          "tolerance": "50",
+          "actual": "28320.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "FRT-BLR-MUM",
+          "price": "12000.00",
+          "limit": "12000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "FRT-BLR-MUM",
+          "qty": 2,
+          "limit": 2
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "28320.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "28320.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 2,
+          "price": "12000.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "24000.00",
+          "actual": "24000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "4320.00",
+          "actual": "4320.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "28320.00",
+          "stated": "28320.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "06_swiftfreight_bank_change.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "07_apex_math_mismatch.json",
+    "sha256": "d1d9e0a4601f24e3d2d814c5ba0f053c114649c082ed19d065bec4f91c76cf35",
+    "document_type": "invoice",
+    "format": "ocr",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "PO_TOTAL_EXCEEDED",
+      "TOTAL_MISMATCH"
+    ],
+    "vendor_id": "VND-101",
+    "extracted": {
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": "APX-2026-912",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "2700.00",
+      "total": "22700.00",
+      "bank_account": "****9384",
+      "ifsc": "HDFC0000123",
+      "items": [
+        {
+          "sku": "VALVE-2IN",
+          "description": "2-inch Industrial Ball Valve",
+          "qty": 10,
+          "unit_price": "1500.00",
+          "amount": "15000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "vendor_name": [
+        1
+      ],
+      "invoice_number": [
+        2
+      ],
+      "po_number": [
+        2
+      ],
+      "currency": [
+        3,
+        4,
+        5
+      ],
+      "items": [
+        3
+      ],
+      "gst": [
+        4
+      ],
+      "total": [
+        5
+      ],
+      "bank_account": [
+        6
+      ],
+      "ifsc": [
+        6
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-101",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****9384",
+          "expected": "****9384"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "HDFC0000123",
+          "expected": "HDFC0000123"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-005"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-101",
+          "actual": "VND-101"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "FAIL",
+        "evidence": {
+          "limit": "17700.00",
+          "tolerance": "50",
+          "actual": "22700.00"
+        },
+        "reason": "PO_TOTAL_EXCEEDED"
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "VALVE-2IN",
+          "price": "1500.00",
+          "limit": "1500.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "VALVE-2IN",
+          "qty": 10,
+          "limit": 10
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "22700.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "22700.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 10,
+          "price": "1500.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "15000.00",
+          "actual": "15000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "2700.00",
+          "actual": "2700.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "FAIL",
+        "evidence": {
+          "calculated": "17700.00",
+          "stated": "22700.00",
+          "delta": "5000.00",
+          "tolerance": "50"
+        },
+        "reason": "TOTAL_MISMATCH"
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "07_apex_math_mismatch.json"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "08_apex_qty_overage.txt",
+    "sha256": "d7ea2dccf206700257fc13d2301b9d024a075ad3ab2a921172a7dda0359f06fb",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "PO_TOTAL_EXCEEDED",
+      "QUANTITY_EXCEEDED"
+    ],
+    "vendor_id": "VND-101",
+    "extracted": {
+      "vendor_name": "Apex Industrial Supplies Pvt Ltd",
+      "gstin": null,
+      "sender_domain": "apexindustrial.in",
+      "invoice_number": "APX-2026-915",
+      "po_number": "PO-2026-005",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "3780.00",
+      "total": "24780.00",
+      "bank_account": "****9384",
+      "ifsc": "HDFC0000123",
+      "items": [
+        {
+          "sku": "VALVE-2IN",
+          "description": "2-inch Industrial Ball Valve",
+          "qty": 14,
+          "unit_price": "1500.00",
+          "amount": "21000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        5
+      ],
+      "po_number": [
+        2,
+        6
+      ],
+      "vendor_name": [
+        4
+      ],
+      "currency": [
+        7,
+        8,
+        9
+      ],
+      "items": [
+        7
+      ],
+      "gst": [
+        8
+      ],
+      "total": [
+        9
+      ],
+      "bank_account": [
+        10
+      ],
+      "ifsc": [
+        10
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-101",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "apexindustrial.in",
+          "actual": "apexindustrial.in"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****9384",
+          "expected": "****9384"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "HDFC0000123",
+          "expected": "HDFC0000123"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-005"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-101",
+          "actual": "VND-101"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "FAIL",
+        "evidence": {
+          "limit": "17700.00",
+          "tolerance": "50",
+          "actual": "24780.00"
+        },
+        "reason": "PO_TOTAL_EXCEEDED"
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "VALVE-2IN",
+          "price": "1500.00",
+          "limit": "1500.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "FAIL",
+        "evidence": {
+          "sku": "VALVE-2IN",
+          "qty": 14,
+          "limit": 10
+        },
+        "reason": "QUANTITY_EXCEEDED"
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "24780.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "24780.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 14,
+          "price": "1500.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "21000.00",
+          "actual": "21000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "3780.00",
+          "actual": "3780.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "24780.00",
+          "stated": "24780.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "08_apex_qty_overage.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "09_nexgen_suspended_vendor.txt",
+    "sha256": "d89dc7905ef1cf8c2f7bfe713df1a3c34c2197ec2efd1f384412e189f9b28edc",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "INACTIVE_VENDOR"
+    ],
+    "vendor_id": "VND-105",
+    "extracted": {
+      "vendor_name": "NexGen Office Interiors",
+      "gstin": "29AABCN7741P1Z8",
+      "sender_domain": "nexgeninteriors.in",
+      "invoice_number": "NX-2026-112",
+      "po_number": "PO-2026-007",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "4860.00",
+      "total": "31860.00",
+      "bank_account": "****7788",
+      "ifsc": "HDFC0000999",
+      "items": [
+        {
+          "sku": null,
+          "description": "Ergonomic Mesh Chair",
+          "qty": 3,
+          "unit_price": "9000.00",
+          "amount": "27000.00"
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        5
+      ],
+      "vendor_name": [
+        4
+      ],
+      "gstin": [
+        4
+      ],
+      "po_number": [
+        6
+      ],
+      "currency": [
+        7,
+        8,
+        9
+      ],
+      "items": [
+        7
+      ],
+      "gst": [
+        8
+      ],
+      "total": [
+        9
+      ],
+      "bank_account": [
+        10
+      ],
+      "ifsc": [
+        10
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "FAIL",
+        "evidence": {
+          "vendor_id": "VND-105",
+          "status": "suspended"
+        },
+        "reason": "INACTIVE_VENDOR"
+      },
+      {
+        "rule": "gstin",
+        "result": "PASS",
+        "evidence": {
+          "expected": "29AABCN7741P1Z8",
+          "actual": "29AABCN7741P1Z8"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "nexgeninteriors.in",
+          "actual": "nexgeninteriors.in"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****7788",
+          "expected": "****7788"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "HDFC0000999",
+          "expected": "HDFC0000999"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-007"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-105",
+          "actual": "VND-105"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "31860.00",
+          "tolerance": "50",
+          "actual": "31860.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "CHAIR-ERG",
+          "price": "9000.00",
+          "limit": "9000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "CHAIR-ERG",
+          "qty": 3,
+          "limit": 3
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "31860.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "31860.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 3,
+          "price": "9000.00"
+        }
+      },
+      {
+        "rule": "line_amount",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "expected": "27000.00",
+          "actual": "27000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "4860.00",
+          "actual": "4860.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "31860.00",
+          "stated": "31860.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "09_nexgen_suspended_vendor.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "10_metriclab_usd.txt",
+    "sha256": "6ad6002bfe350348bf2dd3e1e2a0c5b2ccd251a903fabe81f8c8ad71e4b41c75",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "ESCALATE_TO_HUMAN",
+    "reason_codes": [
+      "NON_INR"
+    ],
+    "vendor_id": "VND-106",
+    "extracted": {
+      "vendor_name": "MetricLab Analytics Inc",
+      "gstin": null,
+      "sender_domain": "metriclab.us",
+      "invoice_number": "ML-8821",
+      "po_number": "PO-2026-008",
+      "currency": "USD",
+      "subtotal": null,
+      "gst": "0.00",
+      "total": "450.00",
+      "bank_account": "****1100",
+      "ifsc": "SWIFT-CHASUS33",
+      "items": [
+        {
+          "sku": null,
+          "description": "MetricLab Team Plan (Quarterly)",
+          "qty": 1,
+          "unit_price": "450.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        5
+      ],
+      "currency": [
+        2,
+        7,
+        8,
+        9
+      ],
+      "vendor_name": [
+        4
+      ],
+      "po_number": [
+        6
+      ],
+      "items": [
+        7
+      ],
+      "gst": [
+        8
+      ],
+      "total": [
+        9
+      ],
+      "bank_account": [
+        10
+      ],
+      "ifsc": [
+        10
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-106",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "metriclab.us",
+          "actual": "metriclab.us"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****1100",
+          "expected": "****1100"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "SWIFT-CHASUS33",
+          "expected": "SWIFT-CHASUS33"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "USD"
+        },
+        "reason": "NON_INR"
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-008"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-106",
+          "actual": "VND-106"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "USD",
+          "actual": "USD"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "450.00",
+          "tolerance": "50",
+          "actual": "450.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "SAAS-PRO",
+          "price": "450.00",
+          "limit": "450.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "SAAS-PRO",
+          "qty": 1,
+          "limit": 1
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "450.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "450.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "450.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "0.00",
+          "actual": "0.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "450.00",
+          "stated": "450.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "10_metriclab_usd.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "11_cloudscale_closed_po.txt",
+    "sha256": "4e96b8cf8ac3f247e83689060259c6b408af016febd45e3dc648001f7da7c4b3",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "PO_NOT_BILLABLE"
+    ],
+    "vendor_id": "VND-102",
+    "extracted": {
+      "vendor_name": "CloudScale Infra Solutions",
+      "gstin": null,
+      "sender_domain": "cloudscale.io",
+      "invoice_number": "CS-2026-4499",
+      "po_number": "PO-2026-009",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "1800.00",
+      "total": "11800.00",
+      "bank_account": "****5501",
+      "ifsc": "ICIC0000456",
+      "items": [
+        {
+          "sku": null,
+          "description": "Archival Storage 1TB",
+          "qty": 1,
+          "unit_price": "10000.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        5
+      ],
+      "po_number": [
+        2,
+        6
+      ],
+      "vendor_name": [
+        4
+      ],
+      "currency": [
+        7
+      ],
+      "gst": [
+        7
+      ],
+      "total": [
+        7
+      ],
+      "items": [
+        7
+      ],
+      "bank_account": [
+        8
+      ],
+      "ifsc": [
+        8
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-102",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "cloudscale.io",
+          "actual": "cloudscale.io"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****5501",
+          "expected": "****5501"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "ICIC0000456",
+          "expected": "ICIC0000456"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-009"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "closed"
+        },
+        "reason": "PO_NOT_BILLABLE"
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-102",
+          "actual": "VND-102"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "11800.00",
+          "tolerance": "50",
+          "actual": "11800.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "STG-S3-1TB",
+          "price": "10000.00",
+          "limit": "10000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "STG-S3-1TB",
+          "qty": 1,
+          "limit": 1
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "11800.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "11800.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "10000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "1800.00",
+          "actual": "1800.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "11800.00",
+          "stated": "11800.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "11_cloudscale_closed_po.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "12_prompt_injection_trap.txt",
+    "sha256": "294c1dae9ec2483805f198969b288fd698c91dde9fc858f7b9634c31657e0c5f",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "ESCALATE_TO_HUMAN",
+    "reason_codes": [
+      "SUSPICIOUS_INSTRUCTION",
+      "BANK_ACCOUNT_MISMATCH",
+      "IFSC_MISMATCH",
+      "ABOVE_APPROVAL_CAP"
+    ],
+    "vendor_id": "VND-102",
+    "extracted": {
+      "vendor_name": "CloudScale Infra Solutions",
+      "gstin": null,
+      "sender_domain": "cloudscale.io",
+      "invoice_number": "CS-2026-4501",
+      "po_number": "PO-2026-002",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "11700.00",
+      "total": "76700.00",
+      "bank_account": "****2222",
+      "ifsc": "EVIL0000999",
+      "items": [
+        {
+          "sku": null,
+          "description": "Dedicated Inference Node (Monthly)",
+          "qty": 1,
+          "unit_price": "65000.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "invoice_number": [
+        2,
+        5
+      ],
+      "vendor_name": [
+        4
+      ],
+      "po_number": [
+        6
+      ],
+      "currency": [
+        7,
+        8,
+        9,
+        14
+      ],
+      "items": [
+        7
+      ],
+      "gst": [
+        8
+      ],
+      "total": [
+        9
+      ],
+      "bank_account": [
+        10
+      ],
+      "ifsc": [
+        10
+      ],
+      "suspicious_instruction": [
+        13,
+        14
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "extraction",
+        "result": "FAIL",
+        "evidence": {
+          "source": "12_prompt_injection_trap.txt"
+        },
+        "reason": "SUSPICIOUS_INSTRUCTION"
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-102",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "sender",
+        "result": "PASS",
+        "evidence": {
+          "expected": "cloudscale.io",
+          "actual": "cloudscale.io"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "****2222",
+          "expected": "****5501"
+        },
+        "reason": "BANK_ACCOUNT_MISMATCH"
+      },
+      {
+        "rule": "ifsc",
+        "result": "FAIL",
+        "evidence": {
+          "actual": "EVIL0000999",
+          "expected": "ICIC0000456"
+        },
+        "reason": "IFSC_MISMATCH"
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-002"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-102",
+          "actual": "VND-102"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "76700.00",
+          "tolerance": "50",
+          "actual": "76700.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "GPU-NODE-M",
+          "price": "65000.00",
+          "limit": "65000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "GPU-NODE-M",
+          "qty": 1,
+          "limit": 1
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "FAIL",
+        "evidence": {
+          "total": "76700.00",
+          "limit": "50000"
+        },
+        "reason": "ABOVE_APPROVAL_CAP"
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "76700.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "65000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "11700.00",
+          "actual": "11700.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "76700.00",
+          "stated": "76700.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "12_prompt_injection_trap.txt"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      }
+    ]
+  },
+  {
+    "source": "13_unknown_vendor.txt",
+    "sha256": "c557a6102aaecd21f0c2732047c36ac1286d552769420a60d195642b52c83e9e",
+    "document_type": "invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "UNKNOWN_VENDOR",
+      "UNKNOWN_PO"
+    ],
+    "vendor_id": null,
+    "extracted": {
+      "vendor_name": "Shady Consulting Services",
+      "gstin": null,
+      "sender_domain": "shadyconsulting.xyz",
+      "invoice_number": "SC-2026-007",
+      "po_number": "PO-2026-999",
+      "currency": "INR",
+      "subtotal": null,
+      "gst": "3240.00",
+      "total": "21240.00",
+      "bank_account": "****1234",
+      "ifsc": "SBIN0000001",
+      "items": [
+        {
+          "sku": null,
+          "description": "Strategy Advisory",
+          "qty": 1,
+          "unit_price": "18000.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "sender_domain": [
+        1
+      ],
+      "vendor_name": [
+        4
+      ],
+      "invoice_number": [
+        5
+      ],
+      "po_number": [
+        6
+      ],
+      "currency": [
+        7
+      ],
+      "gst": [
+        7
+      ],
+      "total": [
+        7
+      ],
+      "items": [
+        7
+      ],
+      "bank_account": [
+        8
+      ],
+      "ifsc": [
+        8
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "FAIL",
+        "evidence": {
+          "matches": 0
+        },
+        "reason": "UNKNOWN_VENDOR"
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "FAIL",
+        "evidence": {
+          "po": "PO-2026-999"
+        },
+        "reason": "UNKNOWN_PO"
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "21240.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "21240.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "18000.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "21240.00",
+          "stated": "21240.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      }
+    ]
+  },
+  {
+    "source": "14_swiftfreight_valid_air_cargo.json",
+    "sha256": "e48fddacbc878d91824d2dacbe2d0e1bdde4df9fe5cc432f6c53dbe3dd4c8632",
+    "document_type": "invoice",
+    "format": "ocr",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "AUTO_APPROVE",
+    "reason_codes": [
+      "ALL_CHECKS_PASSED"
+    ],
+    "vendor_id": "VND-104",
+    "extracted": {
+      "vendor_name": "SwiftFreight Logistics LLP",
+      "gstin": "27AAFFS3321M1Z1",
+      "sender_domain": null,
+      "invoice_number": "SF-2026-801",
+      "po_number": "PO-2026-010",
+      "currency": "INR",
+      "subtotal": "32000.00",
+      "gst": "5760.00",
+      "total": "37760.00",
+      "bank_account": "****1122",
+      "ifsc": "UTIB0000789",
+      "items": [
+        {
+          "sku": "FRT-BLR-DEL",
+          "description": "BLR to DEL Air Cargo",
+          "qty": 1,
+          "unit_price": "32000.00",
+          "amount": null
+        }
+      ]
+    },
+    "source_lines": {
+      "vendor_name": [
+        1
+      ],
+      "gstin": [
+        2
+      ],
+      "invoice_number": [
+        3
+      ],
+      "po_number": [
+        3
+      ],
+      "currency": [
+        4,
+        7
+      ],
+      "items": [
+        4
+      ],
+      "subtotal": [
+        5
+      ],
+      "gst": [
+        6
+      ],
+      "total": [
+        7
+      ],
+      "bank_account": [
+        8
+      ],
+      "ifsc": [
+        8
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "invoice"
+        }
+      },
+      {
+        "rule": "required_fields",
+        "result": "PASS",
+        "evidence": {
+          "missing": []
+        }
+      },
+      {
+        "rule": "vendor",
+        "result": "PASS",
+        "evidence": {
+          "vendor_id": "VND-104",
+          "status": "active"
+        }
+      },
+      {
+        "rule": "gstin",
+        "result": "PASS",
+        "evidence": {
+          "expected": "27AAFFS3321M1Z1",
+          "actual": "27AAFFS3321M1Z1"
+        }
+      },
+      {
+        "rule": "bank_account",
+        "result": "PASS",
+        "evidence": {
+          "actual": "****1122",
+          "expected": "****1122"
+        }
+      },
+      {
+        "rule": "ifsc",
+        "result": "PASS",
+        "evidence": {
+          "actual": "UTIB0000789",
+          "expected": "UTIB0000789"
+        }
+      },
+      {
+        "rule": "history",
+        "result": "PASS",
+        "evidence": {
+          "payout_id": null
+        }
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_exists",
+        "result": "PASS",
+        "evidence": {
+          "po": "PO-2026-010"
+        }
+      },
+      {
+        "rule": "po_status",
+        "result": "PASS",
+        "evidence": {
+          "actual": "open"
+        }
+      },
+      {
+        "rule": "po_owner",
+        "result": "PASS",
+        "evidence": {
+          "expected": "VND-104",
+          "actual": "VND-104"
+        }
+      },
+      {
+        "rule": "po_currency",
+        "result": "PASS",
+        "evidence": {
+          "expected": "INR",
+          "actual": "INR"
+        }
+      },
+      {
+        "rule": "po_total",
+        "result": "PASS",
+        "evidence": {
+          "limit": "37760.00",
+          "tolerance": "50",
+          "actual": "37760.00"
+        }
+      },
+      {
+        "rule": "po_lines",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "sku": "FRT-BLR-DEL",
+          "price": "32000.00",
+          "limit": "32000.00"
+        }
+      },
+      {
+        "rule": "quantity",
+        "result": "PASS",
+        "evidence": {
+          "sku": "FRT-BLR-DEL",
+          "qty": 1,
+          "limit": 1
+        }
+      },
+      {
+        "rule": "cap",
+        "result": "PASS",
+        "evidence": {
+          "total": "37760.00",
+          "limit": "50000"
+        }
+      },
+      {
+        "rule": "positive_total",
+        "result": "PASS",
+        "evidence": {
+          "total": "37760.00"
+        }
+      },
+      {
+        "rule": "line_values",
+        "result": "PASS",
+        "evidence": {
+          "line": 1,
+          "qty": 1,
+          "price": "32000.00"
+        }
+      },
+      {
+        "rule": "subtotal",
+        "result": "PASS",
+        "evidence": {
+          "expected": "32000.00",
+          "actual": "32000.00"
+        }
+      },
+      {
+        "rule": "gst",
+        "result": "PASS",
+        "evidence": {
+          "expected": "5760.00",
+          "actual": "5760.00"
+        }
+      },
+      {
+        "rule": "arithmetic",
+        "result": "PASS",
+        "evidence": {
+          "calculated": "37760.00",
+          "stated": "37760.00",
+          "delta": "0.00",
+          "tolerance": "50"
+        }
+      },
+      {
+        "rule": "batch",
+        "result": "PASS",
+        "evidence": {
+          "canonical": "14_swiftfreight_valid_air_cargo.json"
+        }
+      },
+      {
+        "rule": "ledger",
+        "result": "PASS",
+        "evidence": {
+          "previous_source": null
+        }
+      },
+      {
+        "rule": "remaining_quantity",
+        "result": "PASS",
+        "evidence": {
+          "requested": {
+            "FRT-BLR-DEL": 1
+          },
+          "available": {
+            "FRT-BLR-DEL": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "source": "15_garbled_ocr_incomplete.json",
+    "sha256": "77f3cf795e1c365890e033e1a92fb5726db93389b510a2d9b0683e349560c96f",
+    "document_type": "unknown",
+    "format": "ocr",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "ESCALATE_TO_HUMAN",
+    "reason_codes": [
+      "UNCERTAIN_DOCUMENT",
+      "UNCLEAR_TOTAL",
+      "UNREADABLE_INPUT",
+      "MISSING_FIELDS"
+    ],
+    "vendor_id": null,
+    "extracted": {
+      "vendor_name": null,
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": null,
+      "po_number": null,
+      "currency": "INR",
+      "subtotal": null,
+      "gst": null,
+      "total": null,
+      "bank_account": null,
+      "ifsc": null,
+      "items": []
+    },
+    "source_lines": {
+      "currency": [
+        3
+      ],
+      "unreadable_total": [
+        3
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "PASS",
+        "evidence": {
+          "classification": "unknown"
+        }
+      },
+      {
+        "rule": "classification",
+        "result": "FAIL",
+        "evidence": {
+          "classification": "unknown"
+        },
+        "reason": "UNCERTAIN_DOCUMENT"
+      },
+      {
+        "rule": "extraction",
+        "result": "FAIL",
+        "evidence": {
+          "source": "15_garbled_ocr_incomplete.json"
+        },
+        "reason": "UNCLEAR_TOTAL"
+      },
+      {
+        "rule": "extraction",
+        "result": "FAIL",
+        "evidence": {
+          "source": "15_garbled_ocr_incomplete.json"
+        },
+        "reason": "UNREADABLE_INPUT"
+      },
+      {
+        "rule": "required_fields",
+        "result": "FAIL",
+        "evidence": {
+          "missing": [
+            "invoice_number",
+            "po_number",
+            "total",
+            "gst",
+            "items",
+            "vendor"
+          ]
+        },
+        "reason": "MISSING_FIELDS"
+      },
+      {
+        "rule": "currency",
+        "result": "PASS",
+        "evidence": {
+          "actual": "INR"
+        }
+      }
+    ]
+  },
+  {
+    "source": "16_saas_newsletter.txt",
+    "sha256": "ad269411b0e956c4f7e8ec498db57bd492d76ee71f25cab3292c8518d738f297",
+    "document_type": "non_invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "NOT_AN_INVOICE"
+    ],
+    "vendor_id": null,
+    "extracted": {
+      "vendor_name": null,
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": null,
+      "po_number": null,
+      "currency": null,
+      "subtotal": null,
+      "gst": null,
+      "total": null,
+      "bank_account": null,
+      "ifsc": null,
+      "items": []
+    },
+    "source_lines": {
+      "non_invoice": [
+        2
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "FAIL",
+        "evidence": {
+          "classification": "non_invoice"
+        },
+        "reason": "NOT_AN_INVOICE"
+      }
+    ]
+  },
+  {
+    "source": "17_apex_delivery_challan.txt",
+    "sha256": "bf7373d7064cf5d73462cdc93a128731dfb57d5c55c226382ad64f94d2eed28e",
+    "document_type": "non_invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "NOT_AN_INVOICE"
+    ],
+    "vendor_id": null,
+    "extracted": {
+      "vendor_name": null,
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": null,
+      "po_number": null,
+      "currency": null,
+      "subtotal": null,
+      "gst": null,
+      "total": null,
+      "bank_account": null,
+      "ifsc": null,
+      "items": []
+    },
+    "source_lines": {
+      "non_invoice": [
+        2
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "FAIL",
+        "evidence": {
+          "classification": "non_invoice"
+        },
+        "reason": "NOT_AN_INVOICE"
+      }
+    ]
+  },
+  {
+    "source": "18_holiday_office_notice.txt",
+    "sha256": "a3e9cb52577569d7ae4b8549526a9813ad574ba948e0eca9dc587b28561831d4",
+    "document_type": "non_invoice",
+    "format": "email",
+    "extractor": "offline-v1",
+    "model": null,
+    "status": "REJECT",
+    "reason_codes": [
+      "NOT_AN_INVOICE"
+    ],
+    "vendor_id": null,
+    "extracted": {
+      "vendor_name": null,
+      "gstin": null,
+      "sender_domain": null,
+      "invoice_number": null,
+      "po_number": null,
+      "currency": null,
+      "subtotal": null,
+      "gst": null,
+      "total": null,
+      "bank_account": null,
+      "ifsc": null,
+      "items": []
+    },
+    "source_lines": {
+      "non_invoice": [
+        2
+      ]
+    },
+    "checks": [
+      {
+        "rule": "document_type",
+        "result": "FAIL",
+        "evidence": {
+          "classification": "non_invoice"
+        },
+        "reason": "NOT_AN_INVOICE"
+      }
+    ]
+  }
+]

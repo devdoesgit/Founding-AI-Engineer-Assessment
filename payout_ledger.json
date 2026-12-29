@@ -1,0 +1,42 @@
+[
+  {
+    "vendor_id": "VND-101",
+    "normalized_number": "APX2026901",
+    "invoice_number": "APX-2026-901",
+    "po_number": "PO-2026-001",
+    "currency": "INR",
+    "status": "AUTO_APPROVE",
+    "source": "01_apex_bolts_email.txt",
+    "quantities": {
+      "BOLT-M8": 20,
+      "WSHR-M8": 10
+    },
+    "amount": "23600.00"
+  },
+  {
+    "vendor_id": "VND-103",
+    "normalized_number": "BP20260519",
+    "invoice_number": "BP-2026-0519",
+    "po_number": "PO-2026-003",
+    "currency": "INR",
+    "status": "AUTO_APPROVE",
+    "source": "03_bharat_cartons.csv",
+    "quantities": {
+      "BOX-5PLY": 500
+    },
+    "amount": "26560.00"
+  },
+  {
+    "vendor_id": "VND-104",
+    "normalized_number": "SF2026801",
+    "invoice_number": "SF-2026-801",
+    "po_number": "PO-2026-010",
+    "currency": "INR",
+    "status": "AUTO_APPROVE",
+    "source": "14_swiftfreight_valid_air_cargo.json",
+    "quantities": {
+      "FRT-BLR-DEL": 1
+    },
+    "amount": "37760.00"
+  }
+]
